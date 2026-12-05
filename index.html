@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Halo CE Spawn Timers V6</title>
+<meta name="description" content="Six spawn countdown timers for Halo: Combat Evolved multiplayer. Unofficial fan project.">
+<meta name="theme-color" content="#0d1014">
+<link rel="icon" type="image/png" sizes="192x192" href="guitar-hero/icons/icon-192.png">
+<link rel="apple-touch-icon" href="guitar-hero/icons/apple-touch-icon.png">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0d1014;--card:#161b22;--line:#2a323d;--ink:#f1f4f8;--soft:#a3adba;--mark:#7ee0b5}
+@media (prefers-color-scheme:light){:root{color-scheme:light;--bg:#f4f3ef;--card:#ffffff;--line:#d9d6cd;--ink:#15171a;--soft:#5b6169;--mark:#0b7a52}}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+ padding:max(28px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+main{max-width:900px;margin:0 auto}
+h1{font-size:clamp(1.6rem,4.6vw,2.3rem);line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+.lead{color:var(--soft);margin:0 0 26px;max-width:60ch}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+a.card{display:block;height:100%;padding:18px 18px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:inherit;text-decoration:none}
+a.card:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+@media (hover:hover){a.card:hover{border-color:var(--mark)}}
+.name{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:650;font-size:1.16rem}
+.ver{font:600 .8rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--mark);white-space:nowrap}
+.card p{margin:6px 0 0;color:var(--soft);font-size:.96rem}
+h2{font-size:1.05rem;margin:30px 0 6px}
+.how{color:var(--soft);margin:0 0 6px;max-width:68ch}
+footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);color:var(--soft);font-size:.86rem}
+</style>
+</head>
+<body>
+<main>
+ <h1>Halo CE Spawn Timers</h1>
+ <p class="lead">Six countdown timers for weapon and power-up spawns in Halo: Combat Evolved multiplayer. Same clock, six looks. Pick one.</p>
+ <ul>
+  <li><a class="card" href="classic/"><span class="name">Classic <span class="ver">V17</span></span><p>Scoreboard look. One big tile for each item.</p></a></li>
+  <li><a class="card" href="guitar-hero/"><span class="name">Guitar Hero <span class="ver">V18</span></span><p>Lanes. Each spawn slides toward the line.</p></a></li>
+  <li><a class="card" href="drop-zone/"><span class="name">Drop Zone <span class="ver">V19</span></span><p>Dot-matrix style. Each spawn drops in as its time comes.</p></a></li>
+  <li><a class="card" href="daylight/"><span class="name">Daylight <span class="ver">V20</span></span><p>Light paper look. Panels fill as a spawn gets close.</p></a></li>
+  <li><a class="card" href="axis/"><span class="name">AXIS <span class="ver">V12</span></span><p>Clean dial with a look-ahead line.</p></a></li>
+  <li><a class="card" href="radar/"><span class="name">Spawn Radar <span class="ver">V11</span></span><p>Pixel-art radar, with a small arcade game.</p></a></li>
+ </ul>
+ <h2>Put one on your home screen</h2>
+ <p class="how">iPad or iPhone: open a timer in Safari, tap Share, then Add to Home Screen. Android: open it in Chrome, tap the menu, then Add to Home screen.</p>
+ <p class="how">Classic and Guitar Hero then work with no internet. The other four need internet to open, and keep running once open.</p>
+ <footer>Package V6 · Unofficial fan project. Not affiliated with or endorsed by Microsoft or Halo Studios.</footer>
+</main>
+</body>
+</html>
